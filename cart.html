@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag - Fleur & Co</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="/" class="logo serif"><i data-lucide="flower-2"></i> Fleur & Co.</a>
+    <div style="display:flex; gap:1rem;">
+      <a href="/cart.html" class="btn-icon-soft" style="position:relative; text-decoration:none;">
+        <i data-lucide="shopping-bag" style="width:18px"></i>
+        <span class="cart-badge" style="position:absolute; top:-5px; right:-5px; background:var(--rose-dark); color:white; font-size:10px; font-weight:bold; border-radius:50%; width:18px; height:18px; display:flex; align-items:center; justify-content:center;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div style="padding-top:8rem; max-width:900px; margin:0 auto; padding-bottom:4rem;">
+    <h1 class="serif" style="font-size:2.5rem; margin-bottom:3rem; text-align:center;">Your Shopping Bag</h1>
+    
+    <div style="display:grid; grid-template-columns: 1fr; gap:3rem;" id="cartLayout">
+      <div id="cartItems">
+        <!-- items -->
+      </div>
+      <div style="background:white; border-radius:24px; padding:2rem; box-shadow:0 10px 30px rgba(229,174,188,0.08); height:fit-content; max-width: 400px; margin: 0 auto; width:100%;">
+        <h2 class="serif" style="font-size:1.5rem; margin-bottom:1.5rem; color:var(--text-main);">Order Summary</h2>
+        <div style="display:flex; justify-content:space-between; margin-bottom:1rem; color:var(--text-light);">
+          <span>Subtotal</span> <span id="subTotal">$0.00</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:2rem; font-weight:600; font-size:1.25rem; color:var(--rose-dark);">
+          <span>Total</span> <span id="totalAmt">$0.00</span>
+        </div>
+        <button class="btn-soft" style="width:100%; text-align:center;">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/cart.js"></script>
+</body>
+</html>

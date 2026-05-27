@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fleur & Co - Aesthetic Lifestyle</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="#" class="logo serif"><i data-lucide="flower-2"></i> Fleur & Co.</a>
+    <div style="display:flex; gap:1rem;">
+      <button class="btn-icon-soft"><i data-lucide="heart" style="width:18px"></i></button>
+      <button class="btn-icon-soft"><i data-lucide="shopping-bag" style="width:18px"></i></button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div data-aos="fade-up">
+        <p style="color:var(--rose-dark); font-weight:600; letter-spacing:2px; text-transform:uppercase; margin-bottom:1rem; font-size:0.875rem;">New Arrivals</p>
+        <h1 class="hero-title">Discover your<br>daily <i>elegance.</i></h1>
+        <p style="color:var(--text-light); font-size:1.125rem; line-height:1.8; margin-bottom:2rem; max-width:400px;">
+          Curated lifestyle essentials, fine fragrances, and delicate accessories for the modern romantic.
+        </p>
+        <a href="#shop" class="btn-soft">Shop the Collection</a>
+      </div>
+      <div data-aos="fade-left" class="hero-img-wrap">
+        <img src="https://cdn.dummyjson.com/products/images/fragrances/Chanel%20Coco%20Noir%20Eau%20De/thumbnail.png" alt="Perfume">
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" style="padding: 4rem 0;">
+    <div style="text-align:center; margin-bottom:3rem;" data-aos="fade-up">
+      <h2 class="serif" style="font-size:2.5rem; margin-bottom:0.5rem;">Curated For You</h2>
+      <p style="color:var(--text-light)">Delicate pieces to complete your look.</p>
+    </div>
+    
+    <div class="product-grid" id="productGrid">
+      <div style="grid-column:1/-1"><div class="loader"></div></div>
+    </div>
+  </section>
+
+  <footer style="background:var(--blush); padding: 4rem 2rem; text-align:center; margin-top:2rem;">
+    <h2 class="logo serif" style="justify-content:center; margin-bottom:1rem;"><i data-lucide="flower-2"></i> Fleur & Co.</h2>
+    <p style="color:var(--text-light); margin-bottom: 2rem;">© 2026 Fleur & Co. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
